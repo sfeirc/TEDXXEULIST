@@ -1,6 +1,6 @@
 /*
  * L'équipe affichée sur la page Équipe, pôle par pôle. Tout se change ici : une ligne par personne.
- * Sur ordinateur, les pôles se suivent par rangées de six (1 + 1 + 4, puis 3 + 3, puis 4) : garder ce compte en tête.
+ * Sur ordinateur, les pôles se suivent par rangées de sept au plus (1 + 1 + 4, puis 4 + 3, puis 4) : garder ce compte en tête.
  * La photo est un portrait détouré (PNG à fond transparent) rangé dans public/equipe ; sans photo, une silhouette la remplace.
  */
 export type Membre = { nom: string; role: string; ecole: string; photo?: string };
@@ -24,6 +24,7 @@ export const POLES: Pole[] = [
       { nom: 'Charles Husson', role: 'Responsable', ecole: 'Télécom SudParis', photo: 'charles-husson.png' },
       { nom: 'Oscar Hu', role: 'Support', ecole: 'Télécom Paris', photo: 'oscar-hu.png' },
       { nom: 'Nicolas De Oliveira-Neige', role: 'Support', ecole: 'Mines Saint-Étienne', photo: 'nicolas-de-oliveira-neige.png' },
+      { nom: 'Paul Gerbaud', role: 'Support', ecole: 'IMT Atlantique', photo: 'paul-gerbaud.png' },
     ],
   },
   {
